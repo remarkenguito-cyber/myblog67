@@ -1,0 +1,94 @@
+body{
+    margin: 0px;
+    background-color: rgb(1, 18, 29);
+}
+main{
+    margin-top: 5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+h1{
+    color:rgb(209, 255, 6);
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+    font-size: 60px;
+    font-weight: bold;
+    font-family: fantasy;
+}
+.yellow {
+    color: yellow;
+}
+
+.red {
+    color: red;
+
+}
+.navbar ul{
+    background-color: rgb(9, 23, 48);
+    list-style-type: none;  
+    padding: 0px ;
+    margin: 0px;
+    overflow: hidden;
+    flex-wrap: wrap;
+}
+.navbar a{
+    display: block;
+    color: rgb(242, 245, 105);
+    text-decoration: none;
+    padding: 15px;
+    text-align: center;
+    margin-left: 10rem;
+    font-size: 1.5rem;
+    transition: background-color 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar a:hover{
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: background-color 0.3s, color 0.3s;
+}
+.navbar li{
+    float: left;
+    transition: background-color 0.3s, color 0.3s;
+}
+h3 {
+    margin-top: 0%;
+    font-size: 75px;
+    text-align: center;
+    color:rgb(184, 224, 4);
+    font-family: cursive;
+}
+p {
+    color:white;
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+    text-align: center;
+    margin-bottom: 20px;
+    position: absolute;
+    nav-down: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.image-container {
+    width: 100%;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+.image-container img {
+    width: 100;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+section {
+    min-height: 100vh;
+    scroll-margin-top: 70px;
+}
